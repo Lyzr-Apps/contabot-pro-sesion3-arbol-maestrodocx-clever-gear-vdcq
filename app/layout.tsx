@@ -9,8 +9,8 @@ import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'CONTABOT PRO - Asistente Contable Inteligente',
+  description: 'Sistema de IA para contabilidad, tributacion, nomina e inventarios para PYMES en Colombia',
   icons: {
     icon: '/lyzr.png',
   },

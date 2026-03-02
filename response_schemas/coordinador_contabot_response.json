@@ -1,0 +1,14 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "modulo": "string - El modulo contable que proceso la consulta",
+    "tipo_consulta": "string - Tipo de consulta identificada",
+    "resultado": "string - Resultado principal del procesamiento",
+    "calculo_detallado": "string - Detalles del calculo o analisis realizado",
+    "base_legal": "string - Normativa legal aplicable citada",
+    "recomendaciones": "string - Recomendaciones del agente",
+    "proximos_pasos": "string - Proximos pasos sugeridos"
+  }
+}

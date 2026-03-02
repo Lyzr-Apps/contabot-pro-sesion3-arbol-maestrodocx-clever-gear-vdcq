@@ -1,0 +1,70 @@
+{
+  "project": "CONTABOT PRO",
+  "description": "Sistema inteligente de contabilidad y asistencia tributaria para PYMES colombianas",
+  "rag_id": "69a57ed1f572c99c0ffc1371",
+  "rag_name": "contabotpronormativaly5c",
+  "agents": {
+    "manager": {
+      "agent_id": "69a57f313e2a21802575f9f6",
+      "name": "Coordinador CONTABOT",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "has_knowledge_base": false,
+      "managed_agents": [
+        "69a57f19690e6e7bd74bda13",
+        "69a57f1959dc22625b367655",
+        "69a57f1a690e6e7bd74bda15",
+        "69a57f1a690e6e7bd74bda17",
+        "69a57f1a3e2a21802575f9f4"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69a57f19690e6e7bd74bda13",
+        "name": "Agente Tributario",
+        "type": "sub_agent",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "has_knowledge_base": true,
+        "rag_id": "69a57ed1f572c99c0ffc1371"
+      },
+      {
+        "agent_id": "69a57f1959dc22625b367655",
+        "name": "Agente de Contabilidad y Facturacion",
+        "type": "sub_agent",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "has_knowledge_base": true,
+        "rag_id": "69a57ed1f572c99c0ffc1371"
+      },
+      {
+        "agent_id": "69a57f1a690e6e7bd74bda15",
+        "name": "Agente de Nomina y RRHH",
+        "type": "sub_agent",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "has_knowledge_base": true,
+        "rag_id": "69a57ed1f572c99c0ffc1371"
+      },
+      {
+        "agent_id": "69a57f1a690e6e7bd74bda17",
+        "name": "Agente de Inventarios y Costos",
+        "type": "sub_agent",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "has_knowledge_base": true,
+        "rag_id": "69a57ed1f572c99c0ffc1371"
+      },
+      {
+        "agent_id": "69a57f1a3e2a21802575f9f4",
+        "name": "Agente de Analitica y Proyecciones",
+        "type": "sub_agent",
+        "model": "sonar-pro",
+        "provider": "perplexity",
+        "has_knowledge_base": true,
+        "rag_id": "69a57ed1f572c99c0ffc1371"
+      }
+    ]
+  }
+}
